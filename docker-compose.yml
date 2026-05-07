@@ -1,0 +1,8 @@
+services:
+  agent:
+    build: .
+    container_name: agent
+    volumes:
+      - .:/app
+    ports:
+      - 8000:8000

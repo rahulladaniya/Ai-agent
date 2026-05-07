@@ -1,0 +1,15 @@
+# ollama 
+# langgraph 
+# langchain 
+# langchain-community 
+# langchain-ollama
+# requests
+# torch --index-url https://download.pytorch.org/whl/cu121
+# transformers 
+# accelerate
+
+
+fastapi
+uvicorn[standard]
+# llama-cpp-python
+websockets
